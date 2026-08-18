@@ -1,0 +1,105 @@
+[class*="fontawesome-"]:before {
+    font-family: 'FontAwesome', sans-serif;
+}
+html {
+    font-family: 'Titillium Web', sans-serif;
+    font-weight: 400;
+    font-size: 1em;
+    color: #222;
+}
+a {
+    color: #222;
+    text-decoration: none;
+}
+a:hover {
+    color: #15C;
+}
+h1 {
+    margin: 2em 0 1em;
+    font-size: 1.1em;
+    font-weight: 400;
+    text-transform: lowercase;
+}
+h2 {
+    margin: 0;
+    font-size: 1em;
+    font-weight: 400;
+    font-style: italic;
+}
+#container {
+    position: absolute;
+    top: 15%;
+    bottom: 15%;
+    left: 10%;
+    right: 10%;
+    min-height: 400px;
+}
+#logo {
+    display: block;
+    margin: 0;
+    font-size: 5em;
+    font-size: 8vw;
+    color: #15C;
+}
+#logo strong {
+    font-weight: 200;
+}
+#logo span {
+    display: none;
+}
+#logo small {
+    font-size: .25em;
+    font-size: 2vw;
+    font-weight: 400;
+}
+.block {
+    position: relative;
+}
+.block:before,
+.block:after {
+    font-weight: 200;
+    content: "+";
+    font-size: 1.1rem;
+    position: absolute;
+    left: -25px;
+    color: #AAA;
+}
+.block:before {
+    top: -1.25rem;
+}
+.block:after {
+    bottom: -1rem;
+}
+#contact {
+    position: absolute;
+    bottom: 0;
+}
+.tel {
+    margin-top: .75em;
+}
+.icon {
+    display: inline-block;
+    padding: 0 .4em 0 0;
+}
+
+@media (max-width: 1024px) {
+    #logo {
+        font-size: 5em;
+    }
+    #logo small {
+        font-size: .25em;
+    }
+}
+
+@media (max-width: 480px) {
+    #logo {
+        font-size: 4em;
+    }
+}
+
+@media (max-height: 600px) and (min-aspect-ratio: 2/1) {
+    #container {
+        top: 5%;
+        bottom: 5%;
+    }
+}
